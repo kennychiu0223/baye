@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# 暫存/轉換檔（若重新產生）
+_converted/
+_ocr_merged/
+
+# 遊戲截圖（原始資料，不上傳 GitHub，保留本機）
+screenshots/
