@@ -8,3 +8,6 @@ _ocr_merged/
 
 # 遊戲截圖（原始資料，不上傳 GitHub，保留本機）
 screenshots/
+
+# 工具腳本（僅本機使用）
+tools/
